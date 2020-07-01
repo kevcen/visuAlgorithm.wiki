@@ -2,7 +2,7 @@
 
 ## Algorithm Demos
 - [A* Pathfinder](A*-Pathfinder)
-- [Dijkstra's Pathfinder](Dijkstras-Pathfinder)
+- [Dijkstra's Pathfinder](Dijkstra's-Pathfinder)
 - [Depth First Search](Depth-First-Search)
 - [Breadth First Search](Breadth-First-Search)
 - [Bubble Sort](Bubble-Sort)
@@ -12,4 +12,4 @@
 - [Bogo Sort](Bogo-Sort)
 - [Linear Search](Linear-Search)
 - [Binary Search](Binary-Search)
-- [Randomised Prim's Maze Generation](Prims-Maze)
+- [Randomised Prim's Maze Generation](Randomised-Prim's-Maze-Generation)

@@ -13,3 +13,4 @@
 - [Linear Search](Linear-Search)
 - [Binary Search](Binary-Search)
 - [Randomised Prim's Maze Generation](Randomised-Prim's-Maze-Generation)
+- [Randomised Kruskal's Maze Generation](Randomised-Kruskal's-Maze-Generation)

@@ -17,12 +17,12 @@
 
 ## User Interface
 ### Key inputs
-For pathfinder algorithms, you can:
-  - press and hold the key 'w' to generate walls on the vertex below the cursor,
-  - press 'm' to instantly generate a new maze.
+* For pathfinder algorithms, you can:
+  * press and hold the key 'w' to make a wall under the cursor,
+  * press 'm' to instantly generate a new maze.
 
 
-Press 'x' to exit.
+* Press 'x' to exit.
 
 ### Changing animation speed
 Use the slider to change the time per frame (in milliseconds).
